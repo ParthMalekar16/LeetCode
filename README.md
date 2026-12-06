@@ -45,6 +45,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/ParthMalekar16/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ParthMalekar16/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/ParthMalekar16/LeetCode/tree/master/2409-count-days-spent-together) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ParthMalekar16/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ParthMalekar16/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ParthMalekar16/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ParthMalekar16/LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -155,6 +156,7 @@
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ParthMalekar16/LeetCode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ParthMalekar16/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Queue
 |  |
 | ------- |
@@ -176,6 +178,7 @@
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ParthMalekar16/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ParthMalekar16/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Memoization
 |  |
 | ------- |
