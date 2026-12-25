@@ -34,6 +34,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ParthMalekar16/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ParthMalekar16/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ParthMalekar16/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ParthMalekar16/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -42,6 +43,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/ParthMalekar16/LeetCode/tree/master/0070-climbing-stairs) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ParthMalekar16/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/ParthMalekar16/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ParthMalekar16/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/ParthMalekar16/LeetCode/tree/master/2409-count-days-spent-together) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ParthMalekar16/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -67,6 +69,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ParthMalekar16/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ParthMalekar16/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/ParthMalekar16/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/ParthMalekar16/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
@@ -75,6 +78,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ParthMalekar16/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ParthMalekar16/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/ParthMalekar16/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/ParthMalekar16/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
