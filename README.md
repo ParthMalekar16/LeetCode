@@ -152,6 +152,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ParthMalekar16/LeetCode/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ParthMalekar16/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Sorting
 |  |
@@ -241,4 +242,8 @@
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ParthMalekar16/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ParthMalekar16/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
